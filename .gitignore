@@ -1,0 +1,6 @@
+vendor/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+composer.lock

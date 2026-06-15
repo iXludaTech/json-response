@@ -1,0 +1,34 @@
+{
+    "name": "ixluda-tech/json-response",
+    "description": "A modern PHP library for structured JSON API responses with comprehensive HTTP status code support.",
+    "keywords": ["json", "response", "api", "rest", "http", "psr", "php"],
+    "license": "MIT",
+    "type": "library",
+
+    "authors": [
+        {
+            "name": "iXluda-Tech",
+            "email": "dev@ixluda.tech",
+            "homepage": "https://ixluda.tech"
+        }
+    ],
+
+    "require": {
+        "php": ">=8.2"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "IxludaTech\\ResponseClass\\": "src/"
+        }
+    },
+
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    },
+
+    "scripts": {
+        "test": "php -l src/"
+    }
+}
